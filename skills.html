@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raiza Mae Portfolio</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="assets/style.css">
+
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+<nav class="navbar">
+    <span class="logo">Raiza Mae D. Goco</span>
+
+    <span class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+    </span>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html"><i class="fas fa-user"></i> About</a>
+        <a href="skills.html"><i class="fas fa-code"></i> Skills</a>
+        <a href="gallery.html"><i class="fas fa-image"></i> Gallery</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+</nav>
+
+
+<section class="skills-section">
+    <h1>My Skills 💙</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Creating websites that work well on mobile, tablet, and desktop devices.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-bug"></i>
+            <h3>Debugging</h3>
+            <p>Fixing errors in code to improve performance.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Problem Solving</h3>
+            <p>Finding efficient solutions to programming problems.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-users"></i>
+            <h3>Teamwork</h3>
+            <p>Working well with others in group projects.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-clock"></i>
+            <h3>Time Management</h3>
+            <p>Managing time to meet deadlines.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>Basic Programming</h3>
+            <p>Knowledge in HTML, CSS, and Java.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="projects-section">
+    <h1>My Projects 💻</h1>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <div class="folder-tab"></div>
+            <div class="project-content">
+                <img src="java.jpg" alt="Clinic System" onclick="openImage(this)">
+                <h3>Clinic Patient Record System</h3>
+                <p>A Java-based system for managing patient records with CRUD functions.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="folder-tab"></div>
+            <div class="project-content">
+                <img src="project 1.jpeg" alt="Portfolio Website" onclick="openImage(this)">
+                <h3>Personal Portfolio Website</h3>
+                <p>A responsive website showcasing my skills and personal information.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<div id="lightbox" onclick="closeImage()">
+    <span class="close-btn">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+<footer class="footer">
+    <p>&copy; 2026 Raiza Mae D. Goco. All Rights Reserved.</p>
+</footer>
+
+
+<script src="assets/script.js"></script>
+
+</body>
+</html>
